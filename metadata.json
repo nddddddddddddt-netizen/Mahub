@@ -1,0 +1,6 @@
+{
+  "name": "MN HUB",
+  "description": "تطبيق MN HUB لمودات ماينكرافت والإضافات، التحديثات التلقائية، طلبات المودات، ولوحة التحكم والمشرفين",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
